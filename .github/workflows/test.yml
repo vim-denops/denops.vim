@@ -96,12 +96,12 @@ jobs:
         with:
           deno-version: "${{ matrix.deno_version }}"
 
-      - uses: rhysd/action-setup-vim@v1.6.1
+      - uses: rhysd/action-setup-vim@v1.6.2
         id: vim
         with:
           version: "${{ matrix.host_version.vim }}"
 
-      - uses: rhysd/action-setup-vim@v1.6.1
+      - uses: rhysd/action-setup-vim@v1.6.2
         id: nvim
         with:
           neovim: true
